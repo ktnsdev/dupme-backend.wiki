@@ -1,5 +1,3 @@
-# Setup
-
 ## Accessing from `master`
 Accessing the API via `master` branch yields the most reliability. Because of that, features that are in development will be disabled or not available at all. To connect to `master` branch, simply call the request to **`dupme-backend.heroku.app`**.
 
